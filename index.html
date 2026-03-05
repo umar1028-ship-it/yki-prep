@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+
+    <!-- ── PWA / App identity ──────────────────────────────────── -->
+    <link rel="manifest" href="/manifest.json" />
+    <meta name="theme-color" content="#1D4ED8" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="YKI Prep" />
+
+    <!-- ── Icons ──────────────────────────────────────────────── -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
+
+    <!-- ── SEO & Social ───────────────────────────────────────── -->
+    <title>YKI Prep — Finnish Language Exam Practice</title>
+    <meta name="description" content="Practice for the Finnish YKI language proficiency exam. Covers reading, writing, grammar and speaking across A1–B2 levels with AI-powered grammar feedback." />
+    <meta name="keywords" content="YKI, Finnish, language exam, kielitutkinto, practice, suomi, A1, A2, B1, B2" />
+    <meta name="author" content="YKI Prep" />
+
+    <!-- ── Open Graph (social sharing) ───────────────────────── -->
+    <meta property="og:title" content="YKI Prep — Finnish Language Exam Practice" />
+    <meta property="og:description" content="AI-powered practice for the Finnish YKI exam. Free to start." />
+    <meta property="og:image" content="/icons/icon-512.png" />
+    <meta property="og:type" content="website" />
+
+    <!-- ── Base styles ────────────────────────────────────────── -->
+    <style>
+      * { box-sizing: border-box; }
+      html, body { margin: 0; padding: 0; background: #020c18; }
+      /* Prevent flash of unstyled content */
+      #root { min-height: 100vh; }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+
+    <!-- ── Register service worker ────────────────────────────── -->
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker
+            .register('/sw.js')
+            .then(reg => console.log('SW registered:', reg.scope))
+            .catch(err => console.log('SW registration failed:', err));
+        });
+      }
+    </script>
+  </body>
+</html>

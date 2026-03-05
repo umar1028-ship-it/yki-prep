@@ -1,0 +1,22 @@
+# Environment variables — NEVER commit
+.env
+.env.local
+.env.production
+
+# Dependencies
+node_modules
+
+# Build output
+dist
+
+# IDE files
+.idea
+*.iml
+
+# Vercel
+.vercel
+
+# System files
+.DS_Store
+Thumbs.db
+android/

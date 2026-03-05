@@ -1,0 +1,39 @@
+{
+  "name": "YKI Prep — Finnish Exam Practice",
+  "short_name": "YKI Prep",
+  "description": "Practice for the Finnish YKI language proficiency exam. Covers reading, writing, grammar and speaking across A1–B2 levels with AI-powered feedback.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#020c18",
+  "theme_color": "#1D4ED8",
+  "lang": "fi",
+  "categories": ["education", "languages"],
+  "icons": [
+    {
+      "src": "/icons/favicon-32.png",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "screenshots": [],
+  "related_applications": [],
+  "prefer_related_applications": false
+}
